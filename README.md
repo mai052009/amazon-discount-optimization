@@ -48,6 +48,4 @@ The following table highlights the average log rating count (our core engagement
 * **Data Manipulation:** `pandas`, `numpy`
 * **Data Visualization:** `matplotlib`, `seaborn`
 
-To set up the environment and interact with the notebook locally, install the required dependencies:
-```bash
-pip install -r requirements.txt
+
